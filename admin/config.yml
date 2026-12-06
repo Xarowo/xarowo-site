@@ -22,7 +22,15 @@ collections:
           - { label: "Podtekst (Hero)", name: "hero_subtitle", widget: "text" }
           - { label: "Timer - Mały Nagłówek", name: "timer_tag", widget: "string" }
           - { label: "Timer - Tytuł", name: "timer_title", widget: "string" }
-          - { label: "Timer - Data", name: "timer_date", widget: "datetime" }
+          - { label: "Timer - Data (przyszła = odliczanie, przeszła = czas od premiery)", name: "timer_date", widget: "datetime" }
+          - { label: "O mnie - Tytuł", name: "about_title", widget: "string" }
+          - { label: "O mnie - Tekst (każdy akapit w nowej linii)", name: "about_text", widget: "text" }
+          - label: "Gatunki (dodawaj, usuwaj, zmieniaj kolejność)"
+            name: "genres"
+            label_singular: "gatunek"
+            widget: "list"
+            add_to_top: false
+            field: { label: "Gatunek", name: "genre", widget: "string" }
 
       - label: "Strona Kontaktowa"
         name: "contact"
@@ -31,6 +39,13 @@ collections:
           - { label: "Tytuł strony", name: "title", widget: "string" }
           - { label: "Opis", name: "description", widget: "text" }
           - { label: "Adres E-mail", name: "email", widget: "string" }
+
+      - label: "Dane prawne (Polityka prywatności)"
+        name: "legal"
+        file: "data/legalpage.json"
+        fields:
+          - { label: "Pseudonim artystyczny (bez imienia i nazwiska)", name: "name", widget: "string", required: false }
+          - { label: "E-mail w sprawach danych osobowych", name: "email", widget: "string" }
 
   # 2. KOLEKCJA DO DODAWANIA NOWYCH RELEASÓW (MUZYKI)
   - name: "music"
@@ -43,10 +58,10 @@ collections:
       - { label: "Tytuł wydania", name: "title", widget: "string" }
       - { label: "Data wydania", name: "release_date", widget: "datetime", format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
       - { label: "Okładka (Zdjęcie)", name: "cover", widget: "image" }
-      - { label: "Link do Spotify/SoundCloud", name: "link", widget: "string" }
+      - { label: "Link do wydania (Spotify, LANDR, pre-save...)", name: "link", widget: "string" }
       - { label: "Opis / Tracklista", name: "body", widget: "markdown" }
 
-# 3. KOLEKCJA DO EDYCJI STRONY BIO (Sociale + Audio Player)
+# 3. KOLEKCJA DO EDYCJI STRONY BIO (Linki)
   - name: "bio"
     label: "Strona Bio"
     delete: false
@@ -55,14 +70,11 @@ collections:
         name: "bio_data"
         file: "data/biopage.json"
         fields:
-          - { label: "Tytuł Utworu w Playerze", name: "player_title", widget: "string", hint: "np. XAROWO - UNTITLED DUB (ID)" }
-          - { label: "Album / Podpis w Playerze", name: "player_album", widget: "string", hint: "np. Dubplate Special // 2026" }
-          - { label: "Plik Audio (URL lub plik)", name: "player_source", widget: "file", hint: "Wgraj plik .mp3 lub wklej bezpośredni link" }
-          - label: "Ikony i Linki Społecznościowe"
-            name: "socials"
+          - label: "Linki (dodawaj, usuwaj, zmieniaj kolejność)"
+            name: "links"
+            label_singular: "link"
             widget: "list"
-            allow_add: true
             fields:
-              - { label: "Nazwa Platformy", name: "name", widget: "string" }
-              - { label: "Pełny Link (URL)", name: "url", widget: "string" }
-              - { label: "Czysty kod SVG ikony (Wnętrze path)", name: "svg", widget: "text", hint: "Wklej tutaj tylko to, co jest wewnątrz tagu <svg>...</svg>, np. <path d='...'/>" }
+              - { label: "Nazwa", name: "name", widget: "string" }
+              - { label: "Link (URL lub mailto:adres)", name: "url", widget: "string" }
+              - { label: "Grupa", name: "group", widget: "select", options: ["Listen", "Follow", "Work with me"], default: "Listen" }
