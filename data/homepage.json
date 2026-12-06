@@ -3,5 +3,14 @@
   "hero_subtitle": "Music producer, DJ and creative artist",
   "timer_title": "DUALITY",
   "timer_tag": "NEW RELEASE!",
-  "timer_date": "2026-10-23T00:00:00.000+02:00"
+  "timer_date": "2026-10-23T00:00:00.000+02:00",
+  "about_title": "Producer, DJ and mix engineer",
+  "about_text": "Xarowo is a Polish electronic music producer, DJ and mixing and mastering engineer based in Wrocław. The releases cover melodic house, progressive house, speed garage and techno.\nThe catalogue is on Spotify, Apple Music and SoundCloud. Outside of releases, Xarowo takes on bookings, remixes, mix and master work, visuals and collaborations.",
+  "genres": [
+    "Melodic house",
+    "Progressive house",
+    "Speed garage",
+    "Techno",
+    "EDM"
+  ]
 }
