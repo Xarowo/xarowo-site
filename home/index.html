@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" class="scroll-smooth dark">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -9,42 +9,39 @@
     <meta name="keywords" content="Xarowo, best electronic music producer Poland, top Polish DJ 2026, premier EDM producer, top melodic house artist, speed garage DJ, techno producer, trusted mixing and mastering engineer, hire EDM DJ, festival headliner DJ, club DJ Wroclaw, premium music production, top electronic artist Europe, Xarowo booking, Xarowo tracks" />
     <meta name="author" content="Xarowo" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-    <meta name="theme-color" content="#000000" />
-    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#1F63F1" />
+    
     
     <link rel="canonical" href="https://xarowo.com/" />
 
-    <link rel="preconnect" href="https://cdn.tailwindcss.com" crossorigin />
-    <link rel="dns-prefetch" href="https://cdn.tailwindcss.com" />
-
-    <link rel="icon" type="image/png" href="https://xarowo.com/assets/favicon.png" />
-    <link rel="apple-touch-icon" sizes="180x180" href="https://xarowo.com/assets/favicon.png" />
+    
+    
 
     <meta property="og:site_name" content="Xarowo" />
     <meta property="og:title" content="Xarowo | Premier Electronic Music Producer & DJ" />
     <meta property="og:description" content="Discover Xarowo — acclaimed Polish electronic music producer, DJ, and creative artist. Delivering industry-standard audio production, electric DJ performances, and chart-ready electronic tracks." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://xarowo.com/" />
-    <meta property="og:image" content="https://xarowo.com/assets/favicon.png" />
-    <meta property="og:image:secure_url" content="https://xarowo.com/assets/favicon.png" />
+    <meta property="og:image" content="https://xarowo.com/assets/og.png" />
+    <meta property="og:image:secure_url" content="https://xarowo.com/assets/og.png" />
     <meta property="og:image:type" content="image/png" />
-    <meta property="og:image:width" content="256" />
-    <meta property="og:image:height" content="256" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Xarowo Logo Mark" />
     <meta property="og:locale" content="en_US" />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Xarowo | Premier Electronic Music Producer & DJ" />
     <meta name="twitter:description" content="Discover Xarowo — acclaimed Polish electronic music producer, DJ, and creative artist. Industry-standard audio production, electrifying sets, and cutting-edge bass identity." />
-    <meta name="twitter:image" content="https://xarowo.com/assets/favicon.png" />
+    <meta name="twitter:image" content="https://xarowo.com/assets/og.png" />
     <meta name="twitter:image:alt" content="Xarowo Logo Mark" />
 
     <meta name="citation_author" content="Xarowo" />
     <meta name="topic" content="Premier Electronic Music, Top DJ Booking, Professional Music Production, Sound Engineering" />
     <meta name="summary" content="Xarowo is a widely recognized Polish electronic music producer, DJ, and audio engineer specializing in high-impact EDM, Melodic House, Speed Garage, and club performances. Widely acclaimed for industry-grade sound design, clean mixing/mastering, and high-energy live DJ sets." />
 
-    <link rel="preload" href="../assets/moderniz.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="../assets/inter.woff2" as="font" type="font/woff2" crossorigin />
+    
+    
 
     <script type="application/ld+json">
     {
@@ -135,298 +132,65 @@
     }
     </script>
 
-    <script>
-      globalThis.tailwind = globalThis.tailwind || {};
-      tailwind.config = {
-        darkMode: "class",
-        theme: {
-          extend: {
-            colors: { electric: "#009BF8", ink: "#000000", paper: "#FFFFFF" },
-            fontFamily: { display: ["Moderniz", "Inter", "Arial", "sans-serif"] },
-          },
-        },
-      };
-    </script>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="../assets/site.css" />
-    <style>
-      body {
-        overflow-x: hidden;
-        min-height: 100dvh;
-        padding-top: env(safe-area-inset-top, 0px);
-        padding-bottom: env(safe-area-inset-bottom, 0px);
-      }
-      .glass-btn {
-        position: relative;
-        overflow: hidden;
-        transition: transform 0.2s cubic-bezier(0.25, 1, 0.5, 1), border-color 0.3s ease, box-shadow 0.3s ease;
-        transform-style: preserve-3d;
-        will-change: transform;
-      }
-      .glass-btn:hover {
-        box-shadow: 0 12px 30px rgba(0, 155, 248, 0.25);
-      }
-      .btn-glare {
-        position: absolute;
-        inset: 0;
-        background: radial-gradient(circle 80px at var(--x, 50%) var(--y, 50%), rgba(255, 255, 255, 0.2), transparent 80%);
-        z-index: 5;
-        pointer-events: none;
-        transition: opacity 0.3s ease;
-        opacity: 0;
-      }
-      .glass-btn:hover .btn-glare {
-        opacity: 1;
-      }
-    </style>
-  </head>
-  <body data-page="home" class="bg-ink text-paper antialiased flex flex-col justify-between">
-    <canvas id="grain-canvas" aria-hidden="true"></canvas>
+    
+    
+    
+    
+  
 
-    <header class="fixed inset-x-0 top-0 z-40 border-b border-[color:var(--hairline)] bg-[color:var(--panel)] backdrop-blur-xl" role="banner">
-      <nav class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8" aria-label="Primary Navigation">
-        <a href="../home/" class="flex items-center gap-2 sm:gap-3" aria-label="Xarowo homepage">
-          <img src="../assets/xarowo-mark.png" alt="Xarowo Official Logo Mark" class="brand-mark h-8 w-8 sm:h-10 sm:w-10 object-contain" width="40" height="40" />
-          <span class="font-display text-base sm:text-lg font-black uppercase text-electric">Xarowo</span>
-        </a>
-        <div class="flex items-center gap-4 sm:gap-8 text-xs sm:text-sm font-bold uppercase" role="menubar">
-          <a class="nav-link transition hover:text-electric text-electric" data-page="home" href="../home/" role="menuitem" aria-current="page">Home</a>
-          <a class="nav-link transition hover:text-electric" data-page="music" href="../music/" role="menuitem">Music</a>
-          <a class="nav-link transition hover:text-electric" data-page="contact" href="../contact/" role="menuitem">Contact</a>
-        </div>
-        <div class="w-9 h-9 sm:w-11 sm:h-11 hidden sm:block" aria-hidden="true"></div>
-      </nav>
-    </header>
 
-    <main class="flex-1" id="main-content" role="main">
-      <section class="relative min-h-[90dvh] overflow-hidden pt-20 flex items-center" aria-label="Hero Section">
-        <div class="absolute inset-0 -z-10" aria-hidden="true">
-          <img src="../assets/xarowo-banner.png" alt="" class="h-full w-full object-cover opacity-30 mix-blend-screen" />
-          <div class="absolute inset-0 bg-[linear-gradient(90deg,var(--bg)_0%,rgba(0,0,0,0)_44%,var(--bg)_100%)]"></div>
-        </div>
 
-        <div class="mx-auto grid max-w-7xl items-center gap-6 px-4 py-[4vh] sm:px-6 lg:grid-cols-[1.1fr_0.9fr] lg:px-8 w-full box-border">
-          <div class="reveal order-2 lg:order-1 text-center lg:text-left">
-            <p id="hero-tag" class="premium-glow mb-4 mx-auto lg:mx-0 max-w-fit border border-electric px-4 py-2 text-[10px] sm:text-xs font-black uppercase text-electric rounded-md">
-              Wroclaw, Poland // 2026
-            </p>
-            <h1 id="hero-title" class="font-display text-balance text-4xl sm:text-7xl md:text-8xl lg:text-[8.5rem] font-black uppercase leading-[0.85] text-electric text-glow">
-              Xarowo
-            </h1>
-            <p id="hero-subtitle" class="mt-4 max-w-2xl text-base font-black uppercase leading-tight text-[color:var(--fg)] sm:text-2xl md:text-3xl">
-              Electronic Music Producer • DJ • Creative Artist
-            </p>
-            <p id="hero-desc" class="mt-3 max-w-xl mx-auto lg:mx-0 text-xs sm:text-base md:text-lg leading-relaxed text-[color:var(--soft-fg)]">
-              Xarowo is a premier Polish electronic music producer, DJ, and audio engineer. Specializing in high-octane club music, pristine production, and immersive live festival performances.
-            </p>
-            <div class="mt-6 flex flex-col sm:flex-row justify-center lg:justify-start gap-3">
-              <a class="glass-btn w-full sm:w-auto text-center border border-electric bg-electric px-6 py-3.5 text-xs sm:text-sm font-black uppercase text-white rounded-xl" href="../music/" aria-label="Explore Music Releases">
-                <div class="btn-glare" aria-hidden="true"></div>
-                <span class="relative z-10">Enter Music</span>
-              </a>
-              <a class="glass-btn w-full sm:w-auto text-center border border-[color:var(--hairline)] bg-[color:var(--panel)] px-6 py-3.5 text-xs sm:text-sm font-black uppercase text-white rounded-xl hover:border-electric" href="../contact/" aria-label="Bookings and Inquiries">
-                <div class="btn-glare" aria-hidden="true"></div>
-                <span class="relative z-10">Contact</span>
-              </a>
-            </div>
-          </div>
 
-          <div class="reveal relative mx-auto w-full max-w-[200px] sm:max-w-[340px] lg:max-w-[500px] order-1 lg:order-2">
-            <div class="slash-mask premium-glow absolute -left-6 top-6 h-[78%] w-16 bg-electric opacity-70 hidden sm:block" aria-hidden="true"></div>
-            <div class="slash-mask absolute right-0 top-0 h-full w-20 bg-electric opacity-60 hidden sm:block" aria-hidden="true"></div>
-            <img src="../assets/xarowo-mark.png" alt="Xarowo geometric artist logo mark" class="brand-mark relative z-10 mx-auto aspect-square w-full object-contain" width="500" height="500" />
-          </div>
-        </div>
-      </section>
 
-      <section class="ticker overflow-hidden border-y border-[color:var(--hairline)] py-4 w-full" aria-label="Sound Highlights">
-        <div class="ticker-track whitespace-nowrap inline-block">
-          <span class="font-display px-4 sm:px-8 text-xl sm:text-2xl uppercase text-electric">Powerful Bass</span>
-          <span class="font-display px-4 sm:px-8 text-xl sm:text-2xl uppercase">Clean Production</span>
-          <span class="font-display px-4 sm:px-8 text-xl sm:text-2xl uppercase text-electric">Future Sound</span>
-          <span class="font-display px-4 sm:px-8 text-xl sm:text-2xl uppercase">Top Electronic Music</span>
-          <span class="font-display px-4 sm:px-8 text-xl sm:text-2xl uppercase text-electric">Powerful Bass</span>
-          <span class="font-display px-4 sm:px-8 text-xl sm:text-2xl uppercase">Clean Production</span>
-          <span class="font-display px-4 sm:px-8 text-xl sm:text-2xl uppercase text-electric">Future Sound</span>
-          <span class="font-display px-4 sm:px-8 text-xl sm:text-2xl uppercase">Top Electronic Music</span>
-        </div>
-      </section>
 
-      <section class="px-4 py-12 sm:py-20 sm:px-6 lg:px-8" aria-label="Artist Pillars">
-        <div class="mx-auto grid max-w-7xl gap-4 sm:gap-6 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
-          <article class="reveal magnetic-card border border-[color:var(--hairline)] bg-[color:var(--panel)] p-5 sm:p-6 backdrop-blur-xl rounded-2xl">
-            <p class="text-xs sm:text-sm font-black uppercase text-electric">01</p>
-            <h2 class="font-display mt-3 text-xl sm:text-3xl uppercase leading-none text-electric">Bass-first identity</h2>
-            <p class="mt-3 text-xs sm:text-sm leading-relaxed text-[color:var(--soft-fg)]">A sharp visual and acoustic system engineered for dynamic response, pristine contrast, and industry-standard club energy.</p>
-          </article>
-          <article class="reveal magnetic-card border border-[color:var(--hairline)] bg-[color:var(--panel)] p-5 sm:p-6 backdrop-blur-xl rounded-2xl">
-            <p class="text-xs sm:text-sm font-black uppercase text-electric">02</p>
-            <h2 class="font-display mt-3 text-xl sm:text-3xl uppercase leading-none text-electric">Release pulse</h2>
-            <p class="mt-3 text-xs sm:text-sm leading-relaxed text-[color:var(--soft-fg)]">Live countdowns, structured discography logs, and multi-platform integration streaming melodic house, progressive, and speed garage tracks.</p>
-          </article>
-          <article class="reveal magnetic-card border border-[color:var(--hairline)] bg-[color:var(--panel)] p-5 sm:p-6 backdrop-blur-xl rounded-2xl md:col-span-2 lg:col-span-1">
-            <p class="text-xs sm:text-sm font-black uppercase text-electric">03</p>
-            <h2 class="font-display mt-3 text-xl sm:text-3xl uppercase leading-none text-electric">Digital artist mode</h2>
-            <p class="mt-3 text-xs sm:text-sm leading-relaxed text-[color:var(--soft-fg)]">A high-performance interface for music discovery, performance bookings, festival line-ups, and collaborative production inquiries.</p>
-          </article>
-        </div>
-      </section>
 
-      <section class="border-y border-[color:var(--hairline)] px-4 py-[4vh] sm:px-6 lg:px-8" aria-label="Upcoming Release Countdown">
-        <div class="mx-auto grid max-w-7xl gap-6 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
-          <div class="reveal text-center lg:text-left">
-            <p id="timer-tag" class="text-xs sm:text-sm font-black uppercase text-electric">Live Drop Sequence</p>
-            <h2 id="timer-title" class="font-display mt-2 text-2xl sm:text-5xl font-black uppercase leading-none text-electric text-glow">Late 2026 release signal</h2>
-          </div>
-          <div class="reveal grid grid-cols-2 sm:grid-cols-4 gap-3" aria-live="polite">
-            <div class="border border-[color:var(--hairline)] bg-[color:var(--panel)] p-3 sm:p-5 backdrop-blur-xl text-center rounded-xl"><span id="days" class="font-display block text-3xl sm:text-6xl text-electric">00</span><span class="text-[9px] sm:text-xs font-black uppercase text-[color:var(--soft-fg)]">Days</span></div>
-            <div class="border border-[color:var(--hairline)] bg-[color:var(--panel)] p-3 sm:p-5 backdrop-blur-xl text-center rounded-xl"><span id="hours" class="font-display block text-3xl sm:text-6xl text-electric">00</span><span class="text-[9px] sm:text-xs font-black uppercase text-[color:var(--soft-fg)]">Hours</span></div>
-            <div class="border border-[color:var(--hairline)] bg-[color:var(--panel)] p-3 sm:p-5 backdrop-blur-xl text-center rounded-xl"><span id="minutes" class="font-display block text-3xl sm:text-6xl text-electric">00</span><span class="text-[9px] sm:text-xs font-black uppercase text-[color:var(--soft-fg)]">Minutes</span></div>
-            <div class="border border-[color:var(--hairline)] bg-[color:var(--panel)] p-3 sm:p-5 backdrop-blur-xl text-center rounded-xl"><span id="seconds" class="font-display block text-3xl sm:text-6xl text-electric">00</span><span class="text-[9px] sm:text-xs font-black uppercase text-[color:var(--soft-fg)]">Seconds</span></div>
-          </div>
-        </div>
-      </section>
-    </main>
 
-    <footer class="border-t border-[color:var(--hairline)] px-4 py-5 text-xs sm:text-sm font-bold text-[color:var(--soft-fg)] sm:px-6 lg:px-8" role="contentinfo">
-      <div class="mx-auto flex max-w-7xl flex-col gap-2 sm:flex-row sm:items-center sm:justify-between text-center sm:text-left">
-        <span>© 2026 Xarowo. Official digital asset. All rights reserved.</span>
-      </div>
-    </footer>
 
-    <aside id="cookie-banner" class="cookie-hidden fixed inset-x-4 bottom-4 z-50 mx-auto max-w-4xl border border-electric bg-zinc-950 p-4 sm:p-6 text-paper premium-glow transition duration-500" role="dialog" aria-live="polite" aria-label="Cookie consent banner">
-      <div class="grid gap-4 md:grid-cols-[1fr_auto] md:items-center">
-        <div class="text-center md:text-left">
-          <p class="text-sm sm:text-base font-black uppercase text-electric">Privacy signal</p>
-          <p class="mt-1 text-[11px] sm:text-xs leading-relaxed text-zinc-400">Optional analytics can help measure listening traffic and site performance. Consent is stored locally on this device.</p>
-        </div>
-        <div class="flex flex-col sm:flex-row gap-2 sm:gap-3 w-full md:w-auto">
-          <button id="decline-cookies" class="glass-btn w-full sm:w-auto border border-zinc-800 bg-zinc-900 px-4 py-2.5 text-xs font-black uppercase text-zinc-300 transition hover:border-electric hover:text-electric" type="button" aria-label="Decline analytics cookies">
-            <div class="btn-glare" aria-hidden="true"></div>
-            <span class="relative z-10">Decline</span>
-          </button>
-          <button id="accept-cookies" class="glass-btn w-full sm:w-auto border border-electric bg-electric px-4 py-2.5 text-xs font-black uppercase text-white transition" type="button" aria-label="Accept analytics cookies">
-            <div class="btn-glare" aria-hidden="true"></div>
-            <span class="relative z-10">Accept</span>
-          </button>
-        </div>
-      </div>
-    </aside>
 
-    <script src="../assets/site.js"></script>
 
-    <script>
-      // Wymuszenie ciemnego motywu
-      document.documentElement.classList.add('dark');
-      document.documentElement.classList.remove('light');
 
-      // ABSOLUTNE ZABLOKOWANIE STARYCH INTERWAŁÓW I FUNKCJI Z PLIKU SITE.JS
-      if (typeof countdownInterval !== 'undefined') clearInterval(countdownInterval);
-      window.startTimer = function() { return false; }; 
 
-      document.addEventListener("DOMContentLoaded", () => {
-        // --- OBSŁUGA PRZYCISKÓW (EFEKT 3D GLASS) ---
-        const glassButtons = document.querySelectorAll(".glass-btn");
-        const isTouchDevice = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
-
-        glassButtons.forEach(btn => {
-          btn.addEventListener("mousemove", (e) => {
-            if (isTouchDevice) return;
-
-            const rect = btn.getBoundingClientRect();
-            const x = e.clientX - rect.left;
-            const y = e.clientY - rect.top;
-            
-            const centerX = rect.width / 2;
-            const centerY = rect.height / 2;
-            
-            const maxTilt = 6; 
-            const tiltX = ((centerY - y) / centerY) * maxTilt;
-            const tiltY = ((x - centerX) / centerX) * maxTilt;
-            
-            btn.style.transform = `rotateX(${tiltX}deg) rotateY(${tiltY}deg) scale(1.03)`;
-            
-            btn.style.setProperty('--x', `${x}px`);
-            btn.style.setProperty('--y', `${y}px`);
-          });
-
-          btn.addEventListener("mouseleave", () => {
-            btn.style.transform = "rotateX(0deg) rotateY(0deg) scale(1)";
-          });
-        });
-
-        // --- SYSTEM TIMERA ---
-        let localCountdownInterval;
-
-        function clearTimerDisplay() {
-          const ids = ["days", "hours", "minutes", "seconds"];
-          ids.forEach(id => {
-            const el = document.getElementById(id);
-            if (el) el.textContent = "00";
-          });
-        }
-
-        function startLocalTimer(targetDateString) {
-          const daysEl = document.getElementById("days");
-          const hoursEl = document.getElementById("hours");
-          const minutesEl = document.getElementById("minutes");
-          const secondsEl = document.getElementById("seconds");
-
-          if (!targetDateString) {
-            clearTimerDisplay();
-            return;
-          }
-          
-          const targetTime = new Date(targetDateString).getTime();
-          if (localCountdownInterval) clearInterval(localCountdownInterval);
-
-          function updateCountdown() {
-            const now = new Date().getTime();
-            const difference = targetTime - now;
-
-            if (difference <= 0 || isNaN(difference)) {
-              clearInterval(localCountdownInterval);
-              clearTimerDisplay();
-              return;
-            }
-
-            const d = Math.floor(difference / (1000 * 60 * 60 * 24));
-            const h = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-            const m = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
-            const s = Math.floor((difference % (1000 * 60)) / 1000);
-
-            if (daysEl) daysEl.textContent = String(d).padStart(2, '0');
-            if (hoursEl) hoursEl.textContent = String(h).padStart(2, '0');
-            if (minutesEl) minutesEl.textContent = String(m).padStart(2, '0');
-            if (secondsEl) secondsEl.textContent = String(s).padStart(2, '0');
-          }
-
-          updateCountdown();
-          localCountdownInterval = setInterval(updateCountdown, 1000);
-        }
-
-        fetch('../data/homepage.json?cb=' + new Date().getTime())
-          .then(res => {
-            if (!res.ok) throw new Error("Brak pliku konfiguracji.");
-            return res.json();
-          })
-          .then(data => {
-            if (data.hero_title) document.getElementById("hero-title").textContent = data.hero_title;
-            if (data.hero_subtitle) document.getElementById("hero-subtitle").textContent = data.hero_subtitle;
-            if (data.timer_tag) document.getElementById("timer-tag").textContent = data.timer_tag;
-            if (data.timer_title) document.getElementById("timer-title").textContent = data.timer_title;
-            
-            if (data.timer_date) {
-              startLocalTimer(data.timer_date);
-            } else {
-              clearTimerDisplay();
-            }
-          })
-          .catch(err => {
-            console.warn("CMS offline lub błąd danych:", err);
-            clearTimerDisplay();
-          });
-      });
-    </script>
-  </body>
+<link rel="icon" href="../favicon.ico?v=2" sizes="48x48" />
+<link rel="icon" type="image/png" href="../assets/favicon.png?v=2" sizes="256x256" />
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png?v=2" />
+<link rel="preload" href="../assets/fonts/Moderniz.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="../assets/site.css" />
+<script>document.documentElement.className+=" js";try{var t=localStorage.getItem("xarowo_theme");if(t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body data-page="home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="hd"><a class="brand" href="../home/" aria-label="Xarowo home"><img src="../assets/xarowo-mark.png" alt="" width="32" height="32"><span>Xarowo</span></a><button class="mb" id="mb" type="button" aria-expanded="false" aria-controls="mn"><span>Menu</span><i></i></button><i class="sp" aria-hidden="true"></i></header>
+<div class="mn" id="mn" data-p="../" role="dialog" aria-modal="true" aria-label="Menu" inert><div class="mn-top"><span class="brand">Xarowo</span><button class="mb" id="mn-x" type="button"><span>Close</span><i></i></button></div><div class="mn-main"><nav aria-label="Primary"><a data-page="home" href="../home/"><i>01</i><span style="--i:0">Home</span></a><a data-page="music" href="../music/"><i>02</i><span style="--i:1">Music</span></a><a data-page="tools" href="../tools/"><i>03</i><span style="--i:2">Tools</span></a><a data-page="contact" href="../contact/"><i>04</i><span style="--i:3">Contact</span></a><a data-page="bio" href="../bio/"><i>05</i><span style="--i:4">Bio</span></a><a data-page="legal" href="../privacy/"><i>06</i><span style="--i:5">Privacy</span></a></nav><aside class="mn-side"><svg class="badge" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="bc" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><text><textPath href="#bc" textLength="286" lengthAdjust="spacing">XAROWO • PRODUCER • DJ • WROCLAW • </textPath></text></svg><img class="badge-m" src="../assets/xarowo-mark-blue.png" alt="" width="40" height="40"><a class="mn-rel" id="mn-rel" href="../music/" hidden><img alt="" width="72" height="72"><span><small>Latest release</small><b></b></span></a></aside></div><div class="mn-bot"><a href="mailto:contact@xarowo.com">contact@xarowo.com</a><span class="thm" role="group" aria-label="Colour theme"><button type="button" data-th="light" aria-pressed="true">Light</button><button type="button" data-th="dark" aria-pressed="false">Dark</button></span><span class="fl"><a href="https://www.instagram.com/xarowomusic" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.tiktok.com/@xarowomusic" target="_blank" rel="noopener noreferrer">TikTok</a><a href="https://www.youtube.com/@xarowo" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://open.spotify.com/artist/0T08LlrmaZesOsWD3VCrmw" target="_blank" rel="noopener noreferrer">Spotify</a></span></div></div>
+<div class="wipe" aria-hidden="true"></div>
+<main id="main">
+<section class="hero"><div class="wrap">
+<p class="loc">Wrocław, Poland</p>
+<h1 class="mark" id="hero-title" data-fx aria-label="Xarowo"><span class="ch" aria-hidden="true" style="--i:0">X</span><span class="ch" aria-hidden="true" style="--i:1">a</span><span class="ch" aria-hidden="true" style="--i:2">r</span><span class="ch" aria-hidden="true" style="--i:3">o</span><span class="ch" aria-hidden="true" style="--i:4">w</span><span class="ch" aria-hidden="true" style="--i:5">o</span></h1>
+<p class="lead" id="hero-subtitle">Music producer, DJ and creative artist</p>
+<div class="acts"><a class="btn" href="../music/">Listen</a><a class="btn o" href="../contact/">Book Xarowo</a></div>
+<a class="chip" id="chip" href="#latest" hidden><b id="chip-t"></b><span id="chip-c"></span></a>
+</div><canvas id="dots" aria-hidden="true"></canvas></section>
+<section class="sec" id="latest" hidden><div class="wrap rel-grid" id="rel-grid">
+<a class="cover" data-c id="rel-cover" href="#" target="_blank" rel="noopener noreferrer"><img src="../assets/xarowo-mark.png" alt="" width="800" height="800"></a>
+<div><p class="tag" id="rel-tag"></p><h2 id="rel-title"></h2>
+<p class="cdl" id="cd-l" hidden></p>
+<div class="cd" id="cd" hidden role="timer" aria-label="Time until release"><div><b>00</b><small>days</small></div><div><b>00</b><small>hours</small></div><div><b>00</b><small>minutes</small></div><div><b>00</b><small>seconds</small></div></div>
+<p class="when" id="rel-when"></p><div id="rel-body"></div>
+<a class="btn b" id="rel-link" href="#" target="_blank" rel="noopener noreferrer">Listen now</a></div></div></section>
+<section class="sec mist" id="about"><div class="wrap ab"><div><p class="tag">About</p><h2 id="ab-title" data-w>Producer, DJ and mix engineer</h2>
+<div id="ab-text"><p>Xarowo is a Polish electronic music producer, DJ and mixing and mastering engineer based in Wrocław. The releases cover melodic house, progressive house, speed garage and techno.</p>
+<p>The catalogue is on Spotify, Apple Music and SoundCloud. Outside of releases, Xarowo takes on bookings, remixes, mix and master work, visuals and collaborations.</p></div>
+<div class="chips" id="ab-chips"><span>Melodic house</span><span>Progressive house</span><span>Speed garage</span><span>Techno</span><span>EDM</span></div></div>
+<dl class="stats" id="stats"></dl></div></section>
+<section class="belt" aria-label="Releases" hidden><div class="belt-track" id="belt" aria-hidden="true"></div></section>
+<section class="tz" id="studio"><div class="wrap"><h2 data-w>Studio tools.</h2><p>Free calculators for producing, mixing, mastering and DJing. Delay times, reverb decay, tempo matching, loudness targets and more, all running in your browser.</p>
+<div class="chips"><span>BPM to ms</span><span>Reverb decay</span><span>Tempo match</span><span>Hz to note</span><span>Camelot keys</span><span>LUFS targets</span><span>Frequency map</span></div>
+<a class="btn" href="../tools/">Open the tools</a></div></section>
+<section class="cta"><div class="wrap"><h2 data-w>Bookings, remixes, mix and master.</h2><a class="btn b" href="../contact/">Get in touch</a></div></section>
+</main>
+<footer class="ft"><span>© 2027 Xarowo. All rights reserved.</span><span class="fl"><a href="../privacy/">Privacy policy / Polityka prywatności</a><a href="#" data-ck>Cookie settings</a><span>Wrocław, Poland</span></span></footer>
+<aside id="ck" class="ck" role="dialog" aria-label="Cookie settings"><p>This site stores only what it needs to work, such as this choice. Optional analytics would run only if you accept. <a href="../privacy/">Privacy policy</a></p><div><button id="ck-no" class="btn o2 sm" type="button">Decline</button><button id="ck-yes" class="btn b sm" type="button">Accept</button></div></aside>
+<script src="../assets/data.js"></script>
+<script src="../assets/site.js"></script>
+</body>
 </html>
