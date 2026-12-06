@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 
 <title>Xarowo | Official Website | Electronic Music Producer & DJ</title>
+<meta name="theme-color" content="#1F63F1" />
 
 <meta name="description" content="Official website of Xarowo, a Polish electronic music producer, DJ and artist. Explore music releases, collaborations, DJ sets, press information and booking." />
 
@@ -15,22 +16,19 @@
 
 <link rel="canonical" href="https://xarowo.com/" />
 
-<link rel="icon" type="image/png" href="./assets/favicon.png" />
-<link rel="apple-touch-icon" sizes="180x180" href="./assets/favicon.png" />
-
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://xarowo.com/" />
 <meta property="og:title" content="Xarowo | Electronic Music Producer & DJ" />
 <meta property="og:description" content="Official website of Xarowo. Discover music releases, DJ performances, collaborations, press materials and booking." />
-<meta property="og:image" content="https://xarowo.com/assets/favicon.png" />
+<meta property="og:image" content="https://xarowo.com/assets/og.png" />
 <meta property="og:image:type" content="image/png" />
-<meta property="og:image:width" content="512" />
-<meta property="og:image:height" content="512" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
 
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Xarowo | Electronic Music Producer & DJ" />
 <meta name="twitter:description" content="Official website of Xarowo. Music, DJ sets, releases and booking." />
-<meta name="twitter:image" content="https://xarowo.com/assets/favicon.png" />
+<meta name="twitter:image" content="https://xarowo.com/assets/og.png" />
 
 <script type="application/ld+json">
 {
@@ -63,64 +61,41 @@
     "https://www.youtube.com/@xarowo",
     "https://www.instagram.com/xarowo",
     "https://www.tiktok.com/@xarowo",
-    "https://open.spotify.com/artist/TWOJE_SPOTIFY_ID",
-    "https://music.apple.com/artist/TWOJE_APPLE_ID"
+    "https://open.spotify.com/artist/0T08LlrmaZesOsWD3VCrmw",
+    "https://music.apple.com/us/artist/xarowo/1769504567"
   ]
 }
 </script>
 
-<script src="https://cdn.tailwindcss.com"></script>
 
-<style>
-@keyframes fadeIn {
-from { opacity:0; }
-to { opacity:1; }
-}
 
-@keyframes fadeOut {
-from { opacity:1; }
-to { opacity:0; }
-}
 
-body{
-min-height:100dvh;
-background:#000;
-padding-top:env(safe-area-inset-top,0px);
-padding-bottom:env(safe-area-inset-bottom,0px);
-}
 
-.fade-container{
-animation:fadeIn .6s cubic-bezier(.25,1,.5,1) forwards;
-}
 
-.fade-out-active{
-animation:fadeOut .4s cubic-bezier(.25,1,.5,1) forwards!important;
-}
-</style>
 
+
+
+
+
+
+
+
+
+
+
+
+
+<link rel="icon" href="./favicon.ico?v=2" sizes="48x48" />
+<link rel="icon" type="image/png" href="./assets/favicon.png?v=2" sizes="256x256" />
+<link rel="apple-touch-icon" href="./assets/apple-touch-icon.png?v=2" />
+<link rel="preload" href="./assets/fonts/Moderniz.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="./assets/site.css" />
+<script>document.documentElement.className+=" js";try{var t=localStorage.getItem("xarowo_theme");if(t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
-
-<body class="bg-black flex items-center justify-center overflow-hidden select-none">
-
-<div id="gateway-core" class="fade-container flex items-center justify-center">
-<img
-src="assets/xarowo-mark.png"
-alt="Xarowo Official Logo"
-class="h-20 w-20 sm:h-44 sm:w-44 object-contain block"
-/>
-</div>
-
-<script>
-const core=document.getElementById("gateway-core");
-
-setTimeout(()=>{
-core.classList.add("fade-out-active");
-},800);
-
-setTimeout(()=>{
-window.location.href="home/";
-},1200);
-</script>
-
+<body data-page="splash">
+<main class="splash" id="main"><img src="assets/xarowo-mark.png" alt="Xarowo" width="160" height="160"></main>
+<noscript><p style="text-align:center"><a href="home/" style="color:#fff">Enter xarowo.com</a></p></noscript>
+<script src="./assets/data.js"></script>
+<script src="./assets/site.js"></script>
 </body>
 </html>

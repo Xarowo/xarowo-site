@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Studio tools: BPM to ms, reverb decay, LUFS targets | Xarowo</title>
+<meta name="description" content="Free calculators for producers and DJs: delay times in ms, reverb decay, tempo match, Camelot keys, loudness targets, Hz to note and a frequency map." />
+<link rel="canonical" href="https://xarowo.com/tools/" />
+<meta name="robots" content="index,follow" />
+<meta name="theme-color" content="#1F63F1" />
+<link rel="icon" href="../favicon.ico?v=2" sizes="48x48" />
+<link rel="icon" type="image/png" href="../assets/favicon.png?v=2" sizes="256x256" />
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png?v=2" />
+<link rel="stylesheet" href="../assets/site.css" />
+<script>document.documentElement.className+=" js";try{var t=localStorage.getItem("xarowo_theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body data-page="tools">
+<a class="skip" href="#main">Skip to content</a>
+<header class="hd"><a class="brand" href="../home/" aria-label="Xarowo home"><img src="../assets/xarowo-mark.png" alt="" width="32" height="32"><span>Xarowo</span></a><button class="mb" id="mb" type="button" aria-expanded="false" aria-controls="mn"><span>Menu</span><i></i></button><i class="sp" aria-hidden="true"></i></header>
+<div class="mn" id="mn" data-p="../" role="dialog" aria-modal="true" aria-label="Menu" inert><div class="mn-top"><span class="brand">Xarowo</span><button class="mb" id="mn-x" type="button"><span>Close</span><i></i></button></div><div class="mn-main"><nav aria-label="Primary"><a data-page="home" href="../home/"><i>01</i><span style="--i:0">Home</span></a><a data-page="music" href="../music/"><i>02</i><span style="--i:1">Music</span></a><a data-page="tools" href="../tools/"><i>03</i><span style="--i:2">Tools</span></a><a data-page="contact" href="../contact/"><i>04</i><span style="--i:3">Contact</span></a><a data-page="bio" href="../bio/"><i>05</i><span style="--i:4">Bio</span></a><a data-page="legal" href="../privacy/"><i>06</i><span style="--i:5">Privacy</span></a></nav><aside class="mn-side"><svg class="badge" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="bc" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><text><textPath href="#bc" textLength="286" lengthAdjust="spacing">XAROWO • PRODUCER • DJ • WROCLAW • </textPath></text></svg><img class="badge-m" src="../assets/xarowo-mark-blue.png" alt="" width="40" height="40"><a class="mn-rel" id="mn-rel" href="../music/" hidden><img alt="" width="72" height="72"><span><small>Latest release</small><b></b></span></a></aside></div><div class="mn-bot"><a href="mailto:contact@xarowo.com">contact@xarowo.com</a><span class="thm" role="group" aria-label="Colour theme"><button type="button" data-th="light" aria-pressed="true">Light</button><button type="button" data-th="dark" aria-pressed="false">Dark</button></span><span class="fl"><a href="https://www.instagram.com/xarowomusic" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.tiktok.com/@xarowomusic" target="_blank" rel="noopener noreferrer">TikTok</a><a href="https://www.youtube.com/@xarowo" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://open.spotify.com/artist/0T08LlrmaZesOsWD3VCrmw" target="_blank" rel="noopener noreferrer">Spotify</a></span></div></div>
+<div class="wipe" aria-hidden="true"></div>
+<main id="main" class="page tools"><div class="wrap">
+<h1 class="ph" data-w data-fx>Studio tools</h1>
+<p class="intro">Calculators for producing, mixing, mastering and DJing.</p>
+<p class="hint">Everything runs in your browser and nothing is sent anywhere. Click any value to copy it.</p>
+<section class="bpmp" id="bpmp"><label>Project BPM<input id="g-bpm" type="number" min="20" max="300" step="any" value="124"></label><button class="btn sm tapb" type="button">Tap tempo</button><span class="beatdot" id="dot" aria-hidden="true"></span><p class="meta" id="bm"></p></section>
+<div class="filters" role="group" aria-label="Filter tools"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="time" aria-pressed="false">Tempo and time</button><button type="button" data-f="space" aria-pressed="false">Reverb</button><button type="button" data-f="pitch" aria-pressed="false">Pitch and key</button><button type="button" data-f="mix" aria-pressed="false">Loudness and files</button><button type="button" data-f="freq" aria-pressed="false">Spectrum</button></div>
+<div class="tgrid">
+<section class="tool wide" data-cat="time" data-r><header><h2>Note values</h2></header><p class="h">Delay times and LFO rates for the project tempo: straight, dotted and triplet.</p>
+<div class="split"><div class="tw"><table class="tbl" id="t-delay"></table></div><div><h3>Delay time to BPM</h3><div class="r2"><label class="fi">Delay (ms)<input id="ms-in" type="number" min="1" step="any" value="468.75"></label><label class="fi">Note<select id="ms-note"><option value="1">1/1</option><option value="2">1/2</option><option value="4" selected>1/4</option><option value="8">1/8</option><option value="16">1/16</option></select></label></div><div class="res"><small>Tempo</small><p class="out" id="ms-out"></p></div></div></div></section>
+<section class="tool" data-cat="space" data-r><header><h2>Reverb decay</h2></header><p class="h">Starting points synced to your tempo. A tail that dies before the next hit keeps a mix clear.</p>
+<div class="tw"><table class="tbl" id="t-rev"></table></div><h3>Pre-delay</h3><ul class="pre" id="pre"></ul>
+<h3>Decay time to beats</h3><div class="r2"><label class="fi">Decay (s)<input id="dec-s" type="number" min="0" step="any" value="1.8"></label></div><div class="res"><small>Length</small><p class="out" id="dec-out"></p></div></section>
+<section class="tool" data-cat="time" data-r><header><h2>Arrangement length</h2></header><p class="h">How long a section lasts, and how many bars fit in a time.</p>
+<div class="r2"><label class="fi">Bars<input id="bars" type="number" min="0" step="any" value="32"></label><label class="fi">Beats per bar<input id="bpb" type="number" min="1" step="1" value="4"></label><label class="fi">Seconds<input id="secs" type="number" min="0" step="any" value="60"></label></div>
+<div class="pair"><div class="res"><small>Bars to time</small><p class="out" id="len-out"></p></div><div class="res"><small>Seconds to bars</small><p class="out" id="sec-out"></p></div></div><div class="tw"><table class="tbl" id="t-len"></table></div></section>
+<section class="tool" data-cat="time" data-r><header><h2>Tempo match</h2></header><p class="h">How far to move the pitch fader to go from one BPM to another.</p>
+<div class="r2"><label class="fi">Track A (BPM)<input id="ma" type="number" min="1" step="any" value="120"></label><label class="fi">Track B (BPM)<input id="mb2" type="number" min="1" step="any" value="126"></label></div><div class="res"><small>Change needed</small><p class="out" id="mt-out"></p></div><p class="note2" id="mt-sub"></p></section>
+<section class="tool" data-cat="pitch" data-r><header><h2>Harmonic mixing</h2></header><p class="h">Camelot keys that blend well with the track you are playing.</p>
+<div class="r2"><label class="fi">Key<select id="cam"></select></label></div><div class="keys" id="cam-out"></div></section>
+<section class="tool" data-cat="pitch" data-r><header><h2>Hz and notes</h2></header><p class="h">Tune a kick or a bass to the key of the track.</p>
+<div class="r2"><label class="fi">Frequency (Hz)<input id="hz" type="number" min="1" step="any" value="55"></label><label class="fi">A4 =<input id="a4" type="number" min="400" max="480" step="any" value="440"></label></div><div class="res"><small>Closest note</small><p class="out" id="hz-out"></p></div>
+<div class="r2"><label class="fi">Note<select id="nn"><option value="0">C</option><option value="1">C#</option><option value="2">D</option><option value="3">D#</option><option value="4">E</option><option value="5">F</option><option value="6">F#</option><option value="7">G</option><option value="8">G#</option><option value="9" selected>A</option><option value="10">A#</option><option value="11">B</option></select></label><label class="fi">Octave<input id="oct" type="number" min="0" max="8" step="1" value="1"></label></div><div class="res"><small>Frequency</small><p class="out" id="nn-out"></p></div></section>
+<section class="tool" data-cat="mix" data-r><header><h2>Decibels</h2></header><p class="h">Gain in dB to a multiplier and back.</p>
+<div class="r2"><label class="fi">Gain (dB)<input id="db1" type="number" step="any" value="-6"></label></div><div class="pair"><div class="res"><small>Amplitude</small><p class="out" id="g1"></p></div><div class="res"><small>Power</small><p class="out" id="g2"></p></div></div>
+<div class="r2"><label class="fi">Multiplier<input id="lin" type="number" min="0" step="any" value="0.5"></label></div><div class="res"><small>In dB</small><p class="out" id="g3"></p></div></section>
+<section class="tool" data-cat="mix" data-r><header><h2>Streaming loudness</h2></header><p class="h">What a platform will do to your master.</p>
+<div class="r2"><label class="fi">Platform<select id="plat"><option value="-14" data-up="1">Spotify (−14)</option><option value="-14">YouTube (−14)</option><option value="-14">Tidal (−14)</option><option value="-14">Amazon Music (−14)</option><option value="-15">Deezer (−15)</option><option value="-16" data-up="1">Apple Music (−16)</option></select></label><label class="fi">Your LUFS<input id="cl" type="number" step="any" value="-9"></label><label class="fi">Peak (dBTP)<input id="cp2" type="number" step="any" value="-0.3"></label></div>
+<div class="res"><small>Playback</small><p class="out" id="ld-out"></p></div><p class="note2" id="ld-sub"></p>
+<p class="note2">Commonly cited integrated targets, checked December 2026. Platforms can change them, and some figures (Apple's, for example) come from industry testing, not official documents. A true peak under about −1 dBTP is the usual guideline.</p></section>
+<section class="tool" data-cat="mix" data-r><header><h2>Audio file size</h2></header><p class="h">How much space a recording takes, uncompressed.</p>
+<div class="r2"><label class="fi">Minutes<input id="fm" type="number" min="0" step="any" value="3"></label><label class="fi">Sample rate<select id="fsr"><option value="44100">44.1 kHz</option><option value="48000" selected>48 kHz</option><option value="88200">88.2 kHz</option><option value="96000">96 kHz</option><option value="192000">192 kHz</option></select></label><label class="fi">Bit depth<select id="fbd"><option value="16">16</option><option value="24" selected>24</option><option value="32">32 float</option></select></label><label class="fi">Channels<select id="fch"><option value="1">Mono</option><option value="2" selected>Stereo</option></select></label></div><div class="res"><small>Size</small><p class="out" id="fs-out"></p></div></section>
+<section class="tool wide" data-cat="freq" data-r><header><h2>Frequency map</h2></header><p class="h">Drag across the spectrum to see what lives where, and hear the tone. Keep your volume low.</p>
+<div class="fb" id="fb"></div><input class="fr" id="fr" type="range" min="0" max="1000" value="330" aria-label="Frequency"><div class="r2" style="align-items:center"><div class="res" style="flex:1;min-width:12rem"><small>Frequency</small><p class="out" id="fr-out"></p></div><button class="btn b" id="hear" type="button" aria-pressed="false">Hear it</button></div><p class="note2" id="fr-d"></p></section>
+</div>
+<div class="mini" id="mini"><label>BPM<input id="g-bpm2" type="number" min="20" max="300" step="any" value="124"></label><button class="btn b sm tapb" type="button">Tap</button></div>
+</div></main>
+<footer class="ft"><span>© 2027 Xarowo. All rights reserved.</span><span class="fl"><a href="../privacy/">Privacy policy / Polityka prywatności</a><a href="#" data-ck>Cookie settings</a><span>Wrocław, Poland</span></span></footer>
+<aside id="ck" class="ck" role="dialog" aria-label="Cookie settings"><p>This site stores only what it needs to work, such as this choice. Optional analytics would run only if you accept. <a href="../privacy/">Privacy policy</a></p><div><button id="ck-no" class="btn o2 sm" type="button">Decline</button><button id="ck-yes" class="btn b sm" type="button">Accept</button></div></aside>
+<script src="../assets/data.js"></script>
+<script src="../assets/site.js"></script>
+</body>
+</html>
