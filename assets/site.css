@@ -111,6 +111,9 @@ a:hover>.cover .pl,a:focus-visible>.cover .pl{transform:scale(1)}
 .ck.show{opacity:1;transform:none}
 .ck p{margin:0 0 1rem;font-size:.92rem}
 .ck div{display:flex;gap:.6rem}
+/* Keep the splash fade on the brand blue instead of revealing the default white page background. */
+html:has(body[data-page="splash"]){background:var(--blue)}
+body[data-page="splash"]{background:var(--blue)}
 .splash{display:grid;place-items:center;min-height:100svh;background:var(--blue);transition:opacity .4s}
 .splash.out{opacity:0}
 .splash img{width:clamp(88px,16vw,160px);animation:pop 1.1s var(--ease) both}
