@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" class="scroll-smooth dark">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -9,42 +9,39 @@
 <meta name="keywords" content="Xarowo, contact, booking, remix, mix master, electronic music producer, DJ booking, Poland, Wrocław, EDM, house music, melodic house, progressive house, collaborations" />
 <meta name="author" content="Xarowo" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-<meta name="theme-color" content="#000000" />
-<meta name="color-scheme" content="dark" />
+<meta name="theme-color" content="#1F63F1" />
+
 
 <link rel="canonical" href="https://xarowo.com/contact/" />
 
-<link rel="preconnect" href="https://cdn.tailwindcss.com" crossorigin />
-<link rel="dns-prefetch" href="https://cdn.tailwindcss.com" />
 
-<link rel="icon" type="image/png" href="../assets/favicon.png" />
-<link rel="apple-touch-icon" sizes="180x180" href="../assets/favicon.png" />
+
 
 <meta property="og:site_name" content="Xarowo" />
 <meta property="og:title" content="Xarowo | Contact & Bookings" />
 <meta property="og:description" content="Contact Xarowo for booking, remix work, mix/master, visual identity, event concepts, and direct creative collaborations." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://xarowo.com/contact/" />
-<meta property="og:image" content="https://xarowo.com/assets/favicon.png" />
-<meta property="og:image:secure_url" content="https://xarowo.com/assets/favicon.png" />
+<meta property="og:image" content="https://xarowo.com/assets/og.png" />
+<meta property="og:image:secure_url" content="https://xarowo.com/assets/og.png" />
 <meta property="og:image:type" content="image/png" />
-<meta property="og:image:width" content="256" />
-<meta property="og:image:height" content="256" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="Xarowo Logo Mark" />
 <meta property="og:locale" content="en_US" />
 
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Xarowo | Contact & Bookings" />
 <meta name="twitter:description" content="Contact Xarowo for booking, remix work, mix/master, visual identity, event concepts, and direct creative collaborations." />
-<meta name="twitter:image" content="https://xarowo.com/assets/favicon.png" />
+<meta name="twitter:image" content="https://xarowo.com/assets/og.png" />
 <meta name="twitter:image:alt" content="Xarowo Logo Mark" />
 
 <meta name="citation_author" content="Xarowo" />
 <meta name="topic" content="Electronic Music Booking, Music Production Contact" />
 <meta name="summary" content="Contact page for Xarowo — Polish electronic music producer, DJ and creative artist available for bookings, remixes, and collaborations." />
 
-<link rel="preload" href="../assets/moderniz.woff2" as="font" type="font/woff2" crossorigin />
-<link rel="preload" href="../assets/inter.woff2" as="font" type="font/woff2" crossorigin />
+
+
 
 <script type="application/ld+json">
 {
@@ -124,183 +121,51 @@
 }
 </script>
 
-<script>
-  globalThis.tailwind = globalThis.tailwind || {};
-  tailwind.config = { darkMode: "class", theme: { extend: { colors: { electric: "#009BF8", ink: "#000000", paper: "#FFFFFF" }, fontFamily: { display: ["Moderniz", "Inter", "Arial", "sans-serif"] } } } };
-</script>
-<script src="https://cdn.tailwindcss.com"></script>
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+<link rel="icon" href="../favicon.ico?v=2" sizes="48x48" />
+<link rel="icon" type="image/png" href="../assets/favicon.png?v=2" sizes="256x256" />
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png?v=2" />
+<link rel="preload" href="../assets/fonts/Moderniz.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="../assets/site.css" />
-<style>
-  body {
-    overflow-x: hidden;
-    min-height: 100dvh;
-    padding-top: env(safe-area-inset-top, 0px);
-    padding-bottom: env(safe-area-inset-bottom, 0px);
-  }
-  /* Efekt Liquid Glass i Tilt dla formularza */
-  #contact-form-container {
-    perspective: 1500px;
-  }
-  .glass-card-node {
-    transition: transform 0.2s cubic-bezier(0.25, 1, 0.5, 1), border-color 0.3s ease, box-shadow 0.3s ease;
-    transform-style: preserve-3d;
-    will-change: transform;
-  }
-  .glass-card-node:hover {
-    box-shadow: 0 20px 45px rgba(0, 155, 248, 0.15);
-  }
-  .glass-glare {
-    position: absolute;
-    inset: 0;
-    background: radial-gradient(circle 240px at var(--x, 50%) var(--y, 50%), rgba(255, 255, 255, 0.08), transparent 80%);
-    z-index: 5;
-    pointer-events: none;
-    transition: opacity 0.3s ease;
-    opacity: 0;
-  }
-  .glass-card-node:hover .glass-glare {
-    opacity: 1;
-  }
-  /* Stylowanie pól formularza w ciemnym klimacie */
-  .theme-control {
-    background-color: #09090b;
-    border-color: #27272a;
-    color: #ffffff;
-    -webkit-appearance: none;
-    border-radius: 0.5rem;
-  }
-  .theme-control:focus {
-    border-color: #009BF8;
-  }
-</style>
-  </head>
-  <body data-page="contact" class="bg-ink text-paper antialiased flex flex-col justify-between">
-    <canvas id="grain-canvas" aria-hidden="true"></canvas>
-
-<header class="fixed inset-x-0 top-0 z-40 border-b border-[color:var(--hairline)] bg-[color:var(--panel)] backdrop-blur-xl" role="banner">
-  <nav class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8" aria-label="Primary">
-    <a href="../home/" class="flex items-center gap-2 sm:gap-3" aria-label="Xarowo homepage">
-      <img src="../assets/xarowo-mark.png" alt="Xarowo Official Logo Mark" class="brand-mark h-8 w-8 sm:h-10 sm:w-10 object-contain" width="40" height="40" />
-      <span class="font-display text-base sm:text-lg font-black uppercase text-electric">Xarowo</span>
-    </a>
-    <div class="flex items-center gap-4 sm:gap-8 text-xs sm:text-sm font-bold uppercase" role="menubar">
-      <a class="nav-link transition hover:text-electric" data-page="home" href="../home/" role="menuitem">Home</a>
-      <a class="nav-link transition hover:text-electric" data-page="music" href="../music/" role="menuitem">Music</a>
-      <a class="nav-link transition hover:text-electric text-electric" data-page="contact" href="../contact/" role="menuitem" aria-current="page">Contact</a>
-    </div>
-    <div class="w-9 h-9 sm:w-11 sm:h-11 hidden sm:block" aria-hidden="true"></div>
-  </nav>
-</header>
-
-<main class="pt-20 flex-1 flex flex-col justify-start" id="main-content" role="main">
-  <section class="px-4 py-[4vh] sm:px-6 lg:px-8" aria-label="Contact Information and Form">
-    <div class="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[0.85fr_1.15fr] items-start">
-      
-      <div class="reveal text-center lg:text-left">
-        <p class="text-xs sm:text-sm font-black uppercase text-electric tracking-widest">Contact</p>
-        <h1 class="font-display mt-3 text-4xl sm:text-6xl md:text-7xl lg:text-8xl uppercase leading-[0.86] text-electric text-glow">Send the signal.</h1>
-        <p class="mt-4 max-w-xl mx-auto lg:mx-0 text-sm sm:text-base md:text-lg leading-relaxed text-[color:var(--soft-fg)]">
-          Xarowo is a Polish electronic music producer, DJ and creative artist creating original electronic music, DJ performances and collaborations. Reach out for bookings, remix work, mix/master, visual identity, event concepts, and direct creative collaborations.
-        </p>
-        <div class="mt-6 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-          <a class="premium-glow inline-block w-full sm:w-auto text-center border border-zinc-800 bg-zinc-950 px-5 py-4 text-xs sm:text-sm font-black uppercase text-electric transition hover:border-electric rounded-xl" href="mailto:contact@xarowo.com" aria-label="Send email to contact@xarowo.com">contact@xarowo.com</a>
-          <a class="premium-glow inline-block w-full sm:w-auto text-center border border-zinc-800 bg-zinc-950 px-5 py-4 text-xs sm:text-sm font-black uppercase text-electric transition hover:border-electric rounded-xl" href="https://forms.gle/jgqTAdupCtwbpbh68" target="_blank" rel="noreferrer" aria-label="Services Form">Services Form</a>
-        </div>
-      </div>
-
-      <div id="contact-form-container" class="w-full">
-        <form id="contact-form" class="glass-card-node reveal relative overflow-hidden border border-zinc-800 bg-zinc-950/85 p-5 backdrop-blur-xl sm:p-7 rounded-2xl w-full box-border hover:border-electric" aria-label="Direct Contact Form">
-          <div class="glass-glare" aria-hidden="true"></div>
-          <div class="grid gap-4 grid-cols-1 sm:grid-cols-2 relative z-10">
-            <label class="text-xs font-black uppercase text-electric">Name<input name="name" required class="theme-control mt-1.5 h-11 w-full border px-4 outline-none transition focus:ring-0" aria-required="true" /></label>
-            <label class="text-xs font-black uppercase text-electric">Email<input name="email" required type="email" class="theme-control mt-1.5 h-11 w-full border px-4 outline-none transition focus:ring-0" aria-required="true" /></label>
-          </div>
-          <div class="relative z-10">
-            <label class="mt-4 block text-xs font-black uppercase text-electric">Subject<input name="subject" class="theme-control mt-1.5 h-11 w-full border px-4 outline-none transition focus:ring-0" placeholder="Booking / Remix / Visual / Other" /></label>
-            <label class="mt-4 block text-xs font-black uppercase text-electric">Message<textarea name="message" required rows="5" class="theme-control mt-1.5 w-full resize-y border px-4 py-3 outline-none transition focus:ring-0" aria-required="true"></textarea></label>
-            <button class="x-button premium-glow mt-5 w-full sm:w-auto border border-electric bg-electric px-6 py-4 text-xs sm:text-sm font-black uppercase text-white transition hover:-translate-y-1 rounded-xl" type="submit" aria-label="Submit contact form and open email draft">Open email draft</button>
-          </div>
-        </form>
-      </div>
-
-    </div>
-  </section>
-
-  <section class="ticker theme-invert-bar overflow-hidden border-y border-[color:var(--hairline)] bg-[color:var(--panel)] backdrop-blur-xl py-4 w-full" aria-label="Services Ticker">
-    <div class="ticker-track whitespace-nowrap inline-block">
-      <span class="font-display px-[4vh] text-xl sm:text-2xl uppercase text-white">Bookings</span><span class="font-display px-[4vh] text-xl sm:text-2xl uppercase text-white">Remixes</span><span class="font-display px-[4vh] text-xl sm:text-2xl uppercase text-white">Visuals</span><span class="font-display px-[4vh] text-xl sm:text-2xl uppercase text-white">Collabs</span><span class="font-display px-[4vh] text-xl sm:text-2xl uppercase text-white">Mix/Master</span>
-      <span class="font-display px-[4vh] text-xl sm:text-2xl uppercase text-white">Bookings</span><span class="font-display px-[4vh] text-xl sm:text-2xl uppercase text-white">Remixes</span><span class="font-display px-[4vh] text-xl sm:text-2xl uppercase text-white">Visuals</span><span class="font-display px-[4vh] text-xl sm:text-2xl uppercase text-white">Collabs</span><span class="font-display px-[4vh] text-xl sm:text-2xl uppercase text-white">Mix/Master</span>
-    </div>
-  </section>
-
-  <section class="px-4 py-[4vh] sm:px-6 lg:px-8 w-full" aria-label="Social Media Links">
-    <div class="mx-auto grid max-w-7xl gap-px overflow-hidden border border-zinc-800 bg-zinc-800 grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 rounded-xl">
-      <a class="bg-zinc-950 p-4 sm:p-6 text-sm sm:text-base lg:text-lg font-black uppercase text-center text-white transition hover:bg-electric hover:text-white" href="https://www.instagram.com/xarowomusic" target="_blank" rel="noreferrer" aria-label="Instagram Profile">Instagram</a>
-      <a class="bg-zinc-950 p-4 sm:p-6 text-sm sm:text-base lg:text-lg font-black uppercase text-center text-white transition hover:bg-electric hover:text-white" href="https://www.tiktok.com/@xarowomusic" target="_blank" rel="noreferrer" aria-label="TikTok Profile">TikTok</a>
-      <a class="bg-zinc-950 p-4 sm:p-6 text-sm sm:text-base lg:text-lg font-black uppercase text-center text-white transition hover:bg-electric hover:text-white" href="https://www.youtube.com/@xarowo" target="_blank" rel="noreferrer" aria-label="YouTube Channel">YouTube</a>
-      <a class="bg-zinc-950 p-4 sm:p-6 text-sm sm:text-base lg:text-lg font-black uppercase text-center text-white transition hover:bg-electric hover:text-white" href="https://www.twitch.tv/xarowomusic" target="_blank" rel="noreferrer" aria-label="Twitch Channel">Twitch</a>
-      <a class="bg-zinc-950 p-4 sm:p-6 text-sm sm:text-base lg:text-lg font-black uppercase text-center text-white transition hover:bg-electric hover:text-white" href="https://open.spotify.com/artist/0T08LlrmaZesOsWD3VCrmw" target="_blank" rel="noreferrer" aria-label="Spotify Profile">Spotify</a>
-      <a class="bg-zinc-950 p-4 sm:p-6 text-sm sm:text-base lg:text-lg font-black uppercase text-center text-white transition hover:bg-electric hover:text-white" href="https://music.apple.com/us/artist/xarowo/1769504567" target="_blank" rel="noreferrer" aria-label="Apple Music Profile">Apple</a>
-      <a class="bg-zinc-950 p-4 sm:p-6 text-sm sm:text-base lg:text-lg font-black uppercase text-center text-white transition hover:bg-electric hover:text-white" href="https://soundcloud.com/xarowo" target="_blank" rel="noreferrer" aria-label="SoundCloud Profile">SoundCloud</a>
-      <a class="bg-zinc-950 p-4 sm:p-6 text-sm sm:text-base lg:text-lg font-black uppercase text-center text-white transition hover:bg-electric hover:text-white" href="mailto:contact@xarowo.com" aria-label="Email Contact">Email</a>
-    </div>
-  </section>
-</main>
-
-<footer class="border-t border-[color:var(--hairline)] px-4 py-6 text-xs font-bold text-[color:var(--soft-fg)] sm:px-6 lg:px-8 w-full" role="contentinfo">
-  <div class="mx-auto flex max-w-7xl flex-col gap-2 sm:flex-row sm:items-center sm:justify-between text-center sm:text-left">
-    <span>© 2026 Xarowo. Official digital asset. All rights reserved.</span>
-    <span class="text-electric">Wroclaw // Worldwide</span>
-  </div>
-</footer>
-
-<aside id="cookie-banner" class="cookie-hidden fixed inset-x-4 bottom-4 z-50 mx-auto max-w-4xl border border-electric bg-zinc-950 p-4 sm:p-6 text-paper premium-glow transition duration-500" role="dialog" aria-live="polite" aria-label="Cookie consent banner">
-  <div class="grid gap-4 md:grid-cols-[1fr_auto] md:items-center">
-    <div class="text-center md:text-left">
-      <p class="text-sm sm:text-base font-black uppercase text-electric">Privacy signal</p>
-      <p class="mt-1 text-[11px] sm:text-xs leading-relaxed text-zinc-400">Optional analytics can help measure listening traffic and site performance. Consent is stored locally on this device.</p>
-    </div>
-    <div class="flex flex-col sm:flex-row gap-2 sm:gap-3 w-full md:w-auto">
-      <button id="decline-cookies" class="w-full sm:w-auto border border-zinc-800 bg-zinc-900 px-4 py-2.5 text-xs font-black uppercase text-zinc-400 transition hover:border-electric hover:text-electric" type="button" aria-label="Decline analytics cookies">Decline</button>
-      <button id="accept-cookies" class="x-button w-full sm:w-auto border border-electric bg-electric px-4 py-2.5 text-xs font-black uppercase text-white transition hover:-translate-y-1" type="button" aria-label="Accept analytics cookies">Accept</button>
-    </div>
-  </div>
-</aside>
-
+<script>document.documentElement.className+=" js";try{var t=localStorage.getItem("xarowo_theme");if(t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body data-page="contact">
+<a class="skip" href="#main">Skip to content</a>
+<header class="hd"><a class="brand" href="../home/" aria-label="Xarowo home"><img src="../assets/xarowo-mark.png" alt="" width="32" height="32"><span>Xarowo</span></a><button class="mb" id="mb" type="button" aria-expanded="false" aria-controls="mn"><span>Menu</span><i></i></button><i class="sp" aria-hidden="true"></i></header>
+<div class="mn" id="mn" data-p="../" role="dialog" aria-modal="true" aria-label="Menu" inert><div class="mn-top"><span class="brand">Xarowo</span><button class="mb" id="mn-x" type="button"><span>Close</span><i></i></button></div><div class="mn-main"><nav aria-label="Primary"><a data-page="home" href="../home/"><i>01</i><span style="--i:0">Home</span></a><a data-page="music" href="../music/"><i>02</i><span style="--i:1">Music</span></a><a data-page="tools" href="../tools/"><i>03</i><span style="--i:2">Tools</span></a><a data-page="contact" href="../contact/"><i>04</i><span style="--i:3">Contact</span></a><a data-page="bio" href="../bio/"><i>05</i><span style="--i:4">Bio</span></a><a data-page="legal" href="../privacy/"><i>06</i><span style="--i:5">Privacy</span></a></nav><aside class="mn-side"><svg class="badge" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="bc" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><text><textPath href="#bc" textLength="286" lengthAdjust="spacing">XAROWO • PRODUCER • DJ • WROCLAW • </textPath></text></svg><img class="badge-m" src="../assets/xarowo-mark-blue.png" alt="" width="40" height="40"><a class="mn-rel" id="mn-rel" href="../music/" hidden><img alt="" width="72" height="72"><span><small>Latest release</small><b></b></span></a></aside></div><div class="mn-bot"><a href="mailto:contact@xarowo.com">contact@xarowo.com</a><span class="thm" role="group" aria-label="Colour theme"><button type="button" data-th="light" aria-pressed="true">Light</button><button type="button" data-th="dark" aria-pressed="false">Dark</button></span><span class="fl"><a href="https://www.instagram.com/xarowomusic" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.tiktok.com/@xarowomusic" target="_blank" rel="noopener noreferrer">TikTok</a><a href="https://www.youtube.com/@xarowo" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://open.spotify.com/artist/0T08LlrmaZesOsWD3VCrmw" target="_blank" rel="noopener noreferrer">Spotify</a></span></div></div>
+<div class="wipe" aria-hidden="true"></div>
+<main id="main" class="page"><div class="wrap">
+<div class="ct"><div><h1 id="c-t" data-w data-fx>Say hello.</h1>
+<p id="c-d">Bookings, remixes, mix and master, visuals and collaborations. Tell me what you have in mind and I will get back to you.</p>
+<a class="mail c-mail" href="mailto:contact@xarowo.com">contact@xarowo.com</a><br><a class="mail" href="https://forms.gle/jgqTAdupCtwbpbh68" target="_blank" rel="noopener noreferrer">Services form</a></div>
+<form id="cf" aria-label="Contact form">
+<label class="fld">Name<input name="name" required autocomplete="name"></label>
+<label class="fld">Email<input name="email" type="email" required autocomplete="email"></label>
+<label class="fld">Subject<input name="subject" placeholder="Booking, remix, visuals, other"></label>
+<label class="fld">Message<textarea name="message" rows="5" required></textarea></label>
+<button class="btn b" type="submit">Write the email</button><p class="note" id="cn" aria-live="polite"></p><p class="note">Your message opens in your email app. This site stores nothing. <a href="../privacy/">Privacy policy</a></p></form></div>
+<div class="links"><a class="row" href="https://www.instagram.com/xarowomusic" target="_blank" rel="noopener noreferrer"><span>Instagram</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><a class="row" href="https://www.tiktok.com/@xarowomusic" target="_blank" rel="noopener noreferrer"><span>TikTok</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><a class="row" href="https://www.youtube.com/@xarowo" target="_blank" rel="noopener noreferrer"><span>YouTube</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><a class="row" href="https://www.twitch.tv/xarowomusic" target="_blank" rel="noopener noreferrer"><span>Twitch</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><a class="row" href="https://open.spotify.com/artist/0T08LlrmaZesOsWD3VCrmw" target="_blank" rel="noopener noreferrer"><span>Spotify</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><a class="row" href="https://music.apple.com/us/artist/xarowo/1769504567" target="_blank" rel="noopener noreferrer"><span>Apple Music</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><a class="row" href="https://soundcloud.com/xarowo" target="_blank" rel="noopener noreferrer"><span>SoundCloud</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><a class="row c-mail" href="mailto:contact@xarowo.com"><span>Email</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+</div></main>
+<footer class="ft"><span>© 2027 Xarowo. All rights reserved.</span><span class="fl"><a href="../privacy/">Privacy policy / Polityka prywatności</a><a href="#" data-ck>Cookie settings</a><span>Wrocław, Poland</span></span></footer>
+<aside id="ck" class="ck" role="dialog" aria-label="Cookie settings"><p>This site stores only what it needs to work, such as this choice. Optional analytics would run only if you accept. <a href="../privacy/">Privacy policy</a></p><div><button id="ck-no" class="btn o2 sm" type="button">Decline</button><button id="ck-yes" class="btn b sm" type="button">Accept</button></div></aside>
+<script src="../assets/data.js"></script>
 <script src="../assets/site.js"></script>
-<script>
-  // Wymuszenie ciemnego motywu (usunięcie przełączania na jasny motyw)
-  document.documentElement.classList.add('dark');
-  document.documentElement.classList.remove('light');
-
-  document.addEventListener("DOMContentLoaded", () => {
-    const card = document.querySelector(".glass-card-node");
-    if (!card) return;
-
-    const isTouchDevice = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
-
-    card.addEventListener("mousemove", (e) => {
-      if (isTouchDevice) return;
-
-      const rect = card.getBoundingClientRect();
-      const x = e.clientX - rect.left;
-      const y = e.clientY - rect.top;
-      
-      const centerX = rect.width / 2;
-      const centerY = rect.height / 2;
-      
-      const maxTilt = 2; 
-      const tiltX = ((centerY - y) / centerY) * maxTilt;
-      const tiltY = ((x - centerX) / centerX) * maxTilt;
-      
-      card.style.transform = `rotateX(${tiltX}deg) rotateY(${tiltY}deg) scale(1.005)`;
-      
-      card.style.setProperty('--x', `${x}px`);
-      card.style.setProperty('--y', `${y}px`);
-    });
-
-    card.addEventListener("mouseleave", () => {
-      card.style.transform = "rotateX(0deg) rotateY(0deg) scale(1)";
-    });
-  });
-</script>
+</body>
+</html>
